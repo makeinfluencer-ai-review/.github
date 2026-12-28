@@ -8,6 +8,8 @@ Full disclosure: if you buy through a link in this article, I may earn a commiss
 
 Pricing and policies below are checked against the official pages available in December 2026.
 
+<img width="2818" height="1301" alt="image" src="https://github.com/user-attachments/assets/dffe5874-3afc-44bf-adc9-055a2a593b16" />
+
 ## MakeInfluencer.ai plans and current prices
 
 | Plan | Price and billing | Credits and key differences | Buy |
